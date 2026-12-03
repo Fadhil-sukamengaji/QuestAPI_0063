@@ -38,8 +38,8 @@ import com.example.myapplication.R
 import com.example.myapplication.modeldata.DataSiswa
 import com.example.myapplication.uicontroller.route.DestinasiDetail
 import com.example.myapplication.viewmodel.DetailViewModel
-import com.example.myapplication.viewmodel.StatusUIDetail
 import com.example.myapplication.viewmodel.PenyediaViewModel
+import com.example.myapplication.viewmodel.StatusUIDetail
 import kotlinx.coroutines.launch
 
 @OptIn(ExperimentalMaterial3Api::class)
