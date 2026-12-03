@@ -14,9 +14,7 @@ interface ContainerApp {
 }
 
 class DefaultContainerApp : ContainerApp {
-    // 10.0.2.2 adalah localhost komputer jika pakai Emulator Android Studio
-    // Ganti "folder_php_kamu" sesuai nama folder di htdocs XAMPP
-    private val baseUrl = "http://10.0.2.2/folder_php_kamu/"
+    private val baseUrl = "http://10.0.2.2/umyTI/"
 
     private val logging = HttpLoggingInterceptor().apply {
         level = HttpLoggingInterceptor.Level.BODY
